@@ -1,898 +1,1022 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#11100d">
-  <title>AADHIBHAGAVAN | Martial Arts & Sports Institute</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<title>AADHIBHAGAVAN | Martial Arts & Sports Institute</title>
 
-  <style>
-    :root {
-      --black: #11100d;
-      --dark: #191711;
-      --gold: #c9a45c;
-      --light-gold: #e5cc91;
-      --cream: #f5efdf;
-      --muted: #b8b09f;
+<meta name="description" content="AADHIBHAGAVAN MARTIAL ARTS AND SPORTS INSTITUTE, New Perungalathur, Chennai. Training in Kung Fu, Wushu, Karate, Skating, Silambam and Archery.">
+
+<meta name="theme-color" content="#090909">
+
+<style>
+:root {
+    --black: #090909;
+    --dark: #111111;
+    --gold: #c9a45c;
+    --light-gold: #e5c98d;
+    --white: #f5f2eb;
+    --grey: #a5a5a5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(9,9,9,0.96);
+    border-bottom: 1px solid rgba(201,164,92,0.25);
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand img {
+    width: 49px;
+    height: 49px;
+    object-fit: contain;
+}
+
+.brand-text span {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border: 1px solid var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #090909;
+}
+
+.btn-outline {
+    color: var(--gold);
+    background: transparent;
+}
+
+.btn:hover {
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--black);
+    transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center, #292116 0%, #111 43%, #090909 78%);
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(201,164,92,0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero::before {
+    width: 600px;
+    height: 600px;
+    top: -280px;
+    left: -250px;
+}
+
+.hero::after {
+    width: 700px;
+    height: 700px;
+    bottom: -400px;
+    right: -300px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 100px 0;
+}
+
+.hero-tag {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 25px 0;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #c4c4c4;
+    max-width: 650px;
+    margin: 0 auto 35px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* SECTION COMMON */
+
+section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 43px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--grey);
+    max-width: 650px;
+    margin: auto;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--dark);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-design {
+    min-height: 340px;
+    border: 1px solid rgba(201,164,92,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px;
+    background:
+        radial-gradient(circle, #332a1d, #17130e 60%, #101010);
+}
+
+.about-design h3 {
+    font-size: 35px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.about-design p {
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #bcbcbc;
+    margin-bottom: 17px;
+}
+
+.about-points {
+    margin-top: 25px;
+    list-style: none;
+}
+
+.about-points li {
+    padding: 9px 0;
+    border-bottom: 1px solid #292929;
+    color: var(--light-gold);
+}
+
+/* SPORTS */
+
+.sports {
+    background: var(--black);
+}
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.sport-card {
+    background: linear-gradient(145deg, #1c1c1c, #101010);
+    border: 1px solid #34302a;
+    padding: 35px 25px;
+    transition: 0.35s;
+    min-height: 205px;
+    position: relative;
+}
+
+.sport-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.sport-number {
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+.sport-card h3 {
+    font-size: 23px;
+    margin: 20px 0 10px;
+}
+
+.sport-card p {
+    color: var(--grey);
+    font-size: 14px;
+}
+
+/* PHILOSOPHY */
+
+.philosophy {
+    text-align: center;
+    background: linear-gradient(120deg, #211a10, #111, #211a10);
+    border-top: 1px solid #473a24;
+    border-bottom: 1px solid #473a24;
+}
+
+.philosophy h2 {
+    font-size: clamp(27px, 5vw, 48px);
+    letter-spacing: 3px;
+}
+
+.philosophy h2 span {
+    color: var(--gold);
+}
+
+.philosophy p {
+    color: #c5bba8;
+    letter-spacing: 3px;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+/* TRAINING */
+
+.training {
+    background: var(--dark);
+}
+
+.training-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #54442a;
+    text-align: center;
+    background: #151515;
+}
+
+.training-box h3 {
+    color: var(--gold);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.training-box p {
+    color: var(--grey);
+    margin-bottom: 25px;
+}
+
+/* COACHES */
+
+.coaches {
+    background: var(--black);
+}
+
+.coach-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid #393127;
+    background: #151515;
+}
+
+.coach-box h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.coach-box p {
+    color: var(--grey);
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--dark);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-card {
+    background: #171717;
+    padding: 35px;
+    border: 1px solid #393127;
+}
+
+.contact-card h3 {
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.contact-card p {
+    color: #c2c2c2;
+    margin-bottom: 13px;
+}
+
+.contact-card .btn {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* ENQUIRY FORM */
+
+.enquiry-form {
+    display: grid;
+    gap: 14px;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #0e0e0e;
+    border: 1px solid #393939;
+    color: white;
+    outline: none;
+    font: inherit;
+}
+
+.enquiry-form input:focus,
+.enquiry-form select:focus,
+.enquiry-form textarea:focus {
+    border-color: var(--gold);
+}
+
+.enquiry-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.enquiry-form button {
+    width: 100%;
+}
+
+/* FOOTER */
+
+footer {
+    background: #070707;
+    border-top: 1px solid #3d3020;
+    padding: 45px 0 20px;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content h2 {
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    color: var(--grey);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #bbb;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #242424;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 35px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+/* ANIMATIONS */
+
+.fade-in {
+    animation: fadeIn 1s ease both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
     }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
+}
 
-    body {
-      background: var(--black);
-      color: var(--cream);
-      font-family: 'Montserrat', sans-serif;
-      line-height: 1.7;
-    }
+/* MOBILE */
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(17, 16, 13, 0.96);
-      border-bottom: 1px solid rgba(201, 164, 92, 0.25);
-      backdrop-filter: blur(12px);
-    }
-
-    nav {
-      min-height: 82px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 25px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      min-width: 0;
-    }
-
-    .brand img {
-      width: 58px;
-      height: 58px;
-      object-fit: contain;
-    }
-
-    .brand-name {
-      font-family: 'Cinzel', serif;
-      color: var(--light-gold);
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.5;
-      letter-spacing: 1px;
-    }
-
+@media(max-width:850px) {
     .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      list-style: none;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: #101010;
+        padding: 25px;
+        flex-direction: column;
+        align-items: center;
+        border-bottom: 1px solid var(--gold);
     }
 
-    .nav-links a {
-      transition: color 0.3s;
+    .nav-links.active {
+        display: flex;
     }
 
-    .nav-links a:hover {
-      color: var(--gold);
+    .menu-toggle {
+        display: block;
     }
 
-    .hero {
-      min-height: 650px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 80% 35%, rgba(201,164,92,0.14), transparent 42%),
-        linear-gradient(135deg, #11100d 20%, #211d14 100%);
-      border-bottom: 1px solid rgba(201,164,92,0.2);
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      width: 420px;
-      height: 420px;
-      border: 1px solid rgba(201,164,92,0.13);
-      border-radius: 50%;
-      right: -100px;
-      top: 100px;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 300px;
-      height: 300px;
-      border: 1px solid rgba(201,164,92,0.1);
-      border-radius: 50%;
-      right: -40px;
-      top: 160px;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 760px;
-      padding: 90px 0;
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      text-transform: uppercase;
-      letter-spacing: 5px;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(35px, 6vw, 68px);
-      line-height: 1.2;
-      color: var(--cream);
-      margin-bottom: 22px;
-    }
-
-    h1 span {
-      color: var(--gold);
-    }
-
-    .hero-description {
-      color: var(--muted);
-      max-width: 620px;
-      font-size: 15px;
-      margin-bottom: 32px;
-    }
-
-    .tagline {
-      color: var(--light-gold);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 4px;
-      margin-bottom: 35px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 14px 27px;
-      background: var(--gold);
-      color: #17130b;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: var(--light-gold);
-      transform: translateY(-3px);
-    }
-
-    section {
-      padding: 95px 0;
-    }
-
-    .section-heading {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    .section-heading .eyebrow {
-      margin-bottom: 10px;
-    }
-
-    .section-heading h2 {
-      font-family: 'Cinzel', serif;
-      color: var(--cream);
-      font-size: clamp(27px, 4vw, 40px);
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-top: 12px;
-    }
-
-    .gold-line {
-      width: 65px;
-      height: 2px;
-      background: var(--gold);
-      margin: 20px auto 0;
-    }
-
-    .about {
-      background: var(--cream);
-      color: var(--black);
-    }
-
-    .about .section-heading h2 {
-      color: var(--black);
-    }
-
-    .about .section-heading p {
-      color: #655f52;
-    }
-
-    .about-content {
-      max-width: 800px;
-      margin: auto;
-      text-align: center;
-      color: #514b40;
-      font-size: 15px;
-    }
-
-    .about-content strong {
-      color: #9b762e;
-    }
-
-    .sports {
-      background: var(--black);
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
     }
 
     .sports-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .sport-card {
-      min-height: 175px;
-      padding: 30px 25px;
-      background: linear-gradient(145deg, #211e17, #17150f);
-      border: 1px solid rgba(201,164,92,0.25);
-      transition: 0.35s;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .sport-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: var(--gold);
-      transition: width 0.35s;
-    }
-
-    .sport-card:hover {
-      transform: translateY(-6px);
-      border-color: var(--gold);
-    }
-
-    .sport-card:hover::before {
-      width: 100%;
-    }
-
-    .sport-number {
-      color: var(--gold);
-      font-family: 'Cinzel', serif;
-      font-size: 13px;
-      letter-spacing: 2px;
-    }
-
-    .sport-card h3 {
-      font-family: 'Cinzel', serif;
-      font-size: 21px;
-      color: var(--cream);
-      margin: 13px 0 7px;
-    }
-
-    .sport-card p {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .quote-section {
-      background:
-        linear-gradient(rgba(20,18,13,0.95), rgba(20,18,13,0.95)),
-        radial-gradient(circle at center, #59421c, #11100d);
-      text-align: center;
-      border-top: 1px solid rgba(201,164,92,0.2);
-      border-bottom: 1px solid rgba(201,164,92,0.2);
-    }
-
-    .quote {
-      max-width: 850px;
-      margin: auto;
-      font-family: 'Cinzel', serif;
-      font-size: clamp(23px, 4vw, 38px);
-      line-height: 1.6;
-      color: var(--light-gold);
-    }
-
-    .quote-caption {
-      color: var(--muted);
-      font-size: 12px;
-      letter-spacing: 3px;
-      margin-top: 22px;
-      text-transform: uppercase;
-    }
-
-    .timings {
-      background: #f1ead9;
-      color: var(--black);
-    }
-
-    .timings .section-heading h2 {
-      color: var(--black);
-    }
-
-    .timings .section-heading p {
-      color: #655f52;
-    }
-
-    .timing-table {
-      max-width: 850px;
-      margin: auto;
-      border-collapse: collapse;
-      width: 100%;
-      background: #fffaf0;
-    }
-
-    .timing-table th,
-    .timing-table td {
-      padding: 19px 22px;
-      border-bottom: 1px solid #ded3bb;
-      text-align: left;
-      font-size: 14px;
-    }
-
-    .timing-table th {
-      background: #211e17;
-      color: var(--light-gold);
-      text-transform: uppercase;
-      font-size: 11px;
-      letter-spacing: 1.5px;
-    }
-
-    .timing-table td:first-child {
-      color: #96702e;
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-    .levels {
-      background: var(--black);
-    }
-
-    .levels-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-    }
-
-    .level {
-      padding: 28px 12px;
-      text-align: center;
-      border: 1px solid rgba(201,164,92,0.35);
-      background: #191711;
-    }
-
-    .level h3 {
-      font-family: 'Cinzel', serif;
-      color: var(--light-gold);
-      font-size: 17px;
-    }
-
-    .level p {
-      font-size: 11px;
-      color: var(--muted);
-      margin-top: 7px;
-    }
-
-    .master {
-      background: var(--dark);
-      text-align: center;
-    }
-
-    .master-card {
-      max-width: 650px;
-      margin: auto;
-      padding: 45px 25px;
-      border: 1px solid rgba(201,164,92,0.35);
-      background: #15130e;
-    }
-
-    .master-label {
-      color: var(--gold);
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .master-name {
-      font-family: 'Cinzel', serif;
-      color: var(--cream);
-      font-size: clamp(25px, 4vw, 38px);
-      margin: 15px 0;
-    }
-
-    .master-card p {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .contact {
-      background: var(--cream);
-      color: var(--black);
-    }
-
-    .contact .section-heading h2 {
-      color: var(--black);
-    }
-
-    .contact .section-heading p {
-      color: #655f52;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .contact-item {
-      background: #fffaf0;
-      border: 1px solid #dfd2b5;
-      padding: 28px;
-      text-align: center;
-    }
-
-    .contact-item h3 {
-      font-family: 'Cinzel', serif;
-      font-size: 17px;
-      margin-bottom: 10px;
-    }
-
-    .contact-item p,
-    .contact-item a {
-      color: #80602a;
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    .contact-item a:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      padding: 35px 0;
-      background: #0b0a08;
-      text-align: center;
-      border-top: 1px solid rgba(201,164,92,0.25);
-    }
-
-    .footer-name {
-      font-family: 'Cinzel', serif;
-      color: var(--light-gold);
-      font-size: 15px;
-      letter-spacing: 1px;
-    }
-
-    footer p {
-      color: var(--muted);
-      font-size: 11px;
-      margin-top: 10px;
-    }
-
-    .footer-tagline {
-      color: var(--gold);
-      font-size: 10px;
-      letter-spacing: 3px;
-      margin-top: 14px;
-      font-weight: 700;
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(25px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (max-width: 800px) {
-      nav {
-        flex-direction: column;
-        padding: 14px 0;
-      }
-
-      .nav-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 14px;
-        font-size: 10px;
-      }
-
-      .sports-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .levels-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
     }
 
-    @media (max-width: 520px) {
-      .brand-name {
-        font-size: 11px;
-      }
-
-      .brand img {
-        width: 48px;
-        height: 48px;
-      }
-
-      .hero {
-        min-height: 560px;
-      }
-
-      section {
+    section {
         padding: 70px 0;
-      }
+    }
+}
 
-      .sports-grid,
-      .contact-grid {
+@media(max-width:520px) {
+    .sports-grid {
         grid-template-columns: 1fr;
-      }
+    }
 
-      .timing-table th,
-      .timing-table td {
-        padding: 14px 10px;
+    .hero {
+        min-height: 580px;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .brand {
         font-size: 12px;
-      }
-
-      .sport-card {
-        min-height: 145px;
-      }
     }
 
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
+    .brand-text span {
+        font-size: 8px;
     }
-  </style>
+
+    .training-box,
+    .contact-card {
+        padding: 25px;
+    }
+
+    .whatsapp-float {
+        bottom: 15px;
+        right: 12px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="container">
-      <nav>
-        <a class="brand" href="#home">
-          <img src="logo.jpeg" alt="Academy Logo">
-          <span class="brand-name">
-            AADHIBHAGAVAN<br>
-            MARTIAL ARTS & SPORTS INSTITUTE
-          </span>
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="brand">
+            <img src="logo.jpeg"
+                 alt="Academy Logo"
+                 onerror="this.style.display='none'">
+
+            <div class="brand-text">
+                AADHIBHAGAVAN
+                <span>SPORTS INSTITUTE</span>
+            </div>
         </a>
 
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#sports">Sports</a></li>
-          <li><a href="#timings">Timings</a></li>
-          <li><a href="#contact">Contact</a></li>
+        <button class="menu-toggle"
+                onclick="toggleMenu()"
+                aria-label="Toggle navigation">
+            MENU ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" onclick="closeMenu()">HOME</a></li>
+            <li><a href="#about" onclick="closeMenu()">ABOUT</a></li>
+            <li><a href="#sports" onclick="closeMenu()">SPORTS</a></li>
+            <li><a href="#coaches" onclick="closeMenu()">COACHES</a></li>
+            <li><a href="#contact" onclick="closeMenu()">CONTACT</a></li>
+            <li>
+                <a class="btn btn-primary"
+                   href="https://wa.me/917339224538"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ENQUIRE NOW
+                </a>
+            </li>
         </ul>
-      </nav>
+
     </div>
-  </header>
+</header>
 
-  <main>
 
-    <section class="hero" id="home">
-      <div class="container">
-        <div class="hero-content reveal">
-          <p class="eyebrow">Welcome to our institute</p>
+<!-- HOME -->
 
-          <h1>
+<section class="hero" id="home">
+    <div class="container hero-content fade-in">
+
+        <div class="hero-tag">
+            DISCIPLINE • DEDICATION • EXCELLENCE
+        </div>
+
+        <h1>
             BUILD YOUR<br>
             <span>STRENGTH.</span><br>
-            MASTER YOURSELF.
-          </h1>
+            SHAPE YOUR FUTURE.
+        </h1>
 
-          <p class="hero-description">
-            Discover the power of discipline, confidence and dedication
-            through martial arts and sports training.
-          </p>
+        <p>
+            Welcome to AADHIBHAGAVAN MARTIAL ARTS
+            AND SPORTS INSTITUTE. A place where
+            discipline is developed, skills are
+            strengthened and excellence is pursued.
+        </p>
 
-          <p class="tagline">PRACTICE. DISCIPLINE. EXCEL.</p>
+        <div class="hero-buttons">
+            <a href="https://wa.me/917339224538?text=Hello!%20I%20would%20like%20to%20enquire%20about%20joining%20AADHIBHAGAVAN%20MARTIAL%20ARTS%20AND%20SPORTS%20INSTITUTE."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+                ENQUIRE NOW
+            </a>
 
-          <a href="#contact" class="btn">Contact Us</a>
+            <a href="https://share.google/N08DuNvLHUQ8h7RLb"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-outline">
+                GET DIRECTIONS
+            </a>
         </div>
-      </div>
-    </section>
 
-    <section class="about" id="about">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Who We Are</p>
-          <h2>ABOUT OUR INSTITUTE</h2>
-          <div class="gold-line"></div>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-design">
+                <div>
+                    <h3>AADHIBHAGAVAN</h3>
+                    <p>TRAIN • DISCIPLINE • EXCEL</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+
+                <div class="gold">
+                    ABOUT OUR INSTITUTE
+                </div>
+
+                <h2>
+                    More Than Training.<br>
+                    A Way of Life.
+                </h2>
+
+                <p>
+                    AADHIBHAGAVAN MARTIAL ARTS AND
+                    SPORTS INSTITUTE is dedicated to
+                    developing discipline, confidence,
+                    focus and sporting skills.
+                </p>
+
+                <p>
+                    Through structured training in
+                    multiple sports, we encourage
+                    students to challenge themselves,
+                    develop their abilities and work
+                    towards their goals.
+                </p>
+
+                <ul class="about-points">
+                    <li>✓ Discipline and self-control</li>
+                    <li>✓ Skill development</li>
+                    <li>✓ Confidence and determination</li>
+                    <li>✓ Sportsmanship and teamwork</li>
+                </ul>
+
+            </div>
+
         </div>
 
-        <div class="about-content reveal">
-          <p>
-            <strong>AADHIBHAGAVAN MARTIAL ARTS AND SPORTS INSTITUTE</strong>
-            is dedicated to developing discipline, confidence,
-            concentration and physical skills through martial arts
-            and sports training.
-          </p>
+    </div>
+</section>
 
-          <br>
 
-          <p>
-            Our aim is to encourage students to learn, improve their
-            abilities and work towards achieving their goals through
-            consistent practice and dedication.
-          </p>
-        </div>
-      </div>
-    </section>
+<!-- SPORTS -->
 
-    <section class="sports" id="sports">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Explore Our Training</p>
-          <h2>OUR SPORTS</h2>
-          <div class="gold-line"></div>
-          <p>Learn. Improve. Achieve.</p>
+<section class="sports" id="sports">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>EXPLORE OUR DISCIPLINES</small>
+            <h2>OUR <span class="gold">SPORTS</span></h2>
+            <p>
+                Discover your passion and develop
+                your abilities through our six
+                training disciplines.
+            </p>
         </div>
 
         <div class="sports-grid">
 
-          <div class="sport-card reveal">
-            <span class="sport-number">01</span>
-            <h3>KUNG FU</h3>
-            <p>Develop discipline, coordination and martial arts skills.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">01 / MARTIAL ARTS</span>
+                <h3>Kung Fu</h3>
+                <p>
+                    Develop coordination, discipline,
+                    concentration and martial arts skills.
+                </p>
+            </div>
 
-          <div class="sport-card reveal">
-            <span class="sport-number">02</span>
-            <h3>WUSHU</h3>
-            <p>Build technique, flexibility and focused performance.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">02 / MARTIAL ARTS</span>
+                <h3>Wushu</h3>
+                <p>
+                    Explore traditional and modern
+                    Wushu techniques and movements.
+                </p>
+            </div>
 
-          <div class="sport-card reveal">
-            <span class="sport-number">03</span>
-            <h3>KARATE</h3>
-            <p>Learn control, confidence and traditional martial arts.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">03 / MARTIAL ARTS</span>
+                <h3>Karate</h3>
+                <p>
+                    Build discipline, precision,
+                    focus and self-control.
+                </p>
+            </div>
 
-          <div class="sport-card reveal">
-            <span class="sport-number">04</span>
-            <h3>SKATING</h3>
-            <p>Improve balance, coordination and skating abilities.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">04 / SPORTS</span>
+                <h3>Skating</h3>
+                <p>
+                    Develop balance, coordination,
+                    control and skating skills.
+                </p>
+            </div>
 
-          <div class="sport-card reveal">
-            <span class="sport-number">05</span>
-            <h3>SILAMBAM</h3>
-            <p>Learn traditional martial arts and disciplined practice.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">05 / TRADITIONAL MARTIAL ARTS</span>
+                <h3>Silambam</h3>
+                <p>
+                    Learn traditional Tamil martial
+                    arts and develop movement skills.
+                </p>
+            </div>
 
-          <div class="sport-card reveal">
-            <span class="sport-number">06</span>
-            <h3>ARCHERY</h3>
-            <p>Develop concentration, patience and precision.</p>
-          </div>
+            <div class="sport-card">
+                <span class="sport-number">06 / SPORTS</span>
+                <h3>Archery</h3>
+                <p>
+                    Improve concentration, patience,
+                    precision and consistency.
+                </p>
+            </div>
 
         </div>
-      </div>
-    </section>
 
-    <section class="quote-section">
-      <div class="container reveal">
-        <p class="eyebrow">Our Philosophy</p>
+    </div>
+</section>
 
-        <div class="quote">
-          "Greatness is not achieved in a day.
-          It is built through discipline,
-          dedication and daily practice."
+
+<!-- PHILOSOPHY -->
+
+<section class="philosophy">
+
+    <div class="container">
+
+        <h2>
+            TRAIN <span>DISCIPLINE</span><br>
+            AND EXCEL.
+        </h2>
+
+        <p>
+            YOUR JOURNEY. YOUR DEDICATION. YOUR EXCELLENCE.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TRAINING -->
+
+<section class="training" id="training">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>YOUR JOURNEY STARTS HERE</small>
+            <h2>TRAINING & DEVELOPMENT</h2>
+            <p>
+                Consistency, commitment and continuous
+                improvement are at the heart of training.
+            </p>
         </div>
 
-        <p class="quote-caption">The journey begins with you</p>
-      </div>
-    </section>
+        <div class="training-box">
 
-    <section class="timings" id="timings">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Plan Your Practice</p>
-          <h2>TRAINING TIMINGS</h2>
-          <div class="gold-line"></div>
-          <p>Training schedule at New Perungalathur</p>
+            <h3>5 DAYS OF TRAINING</h3>
+
+            <p>
+                Our training programmes focus on
+                progressive skill development,
+                discipline and sporting excellence.
+                Students also have opportunities
+                to work towards different levels
+                of competition.
+            </p>
+
+            <a href="https://wa.me/917339224538?text=Hello!%20Please%20share%20the%20training%20schedule%20and%20batch%20details."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+                ASK ABOUT BATCHES
+            </a>
+
         </div>
 
-        <div class="reveal">
-          <table class="timing-table">
-            <thead>
-              <tr>
-                <th>Timing</th>
-                <th>Sports</th>
-              </tr>
-            </thead>
+    </div>
 
-            <tbody>
-              <tr>
-                <td>5:00 PM – 6:00 PM</td>
-                <td>Silambam & Karate</td>
-              </tr>
+</section>
 
-              <tr>
-                <td>6:00 PM – 7:00 PM</td>
-                <td>Skating & Archery</td>
-              </tr>
 
-              <tr>
-                <td>7:00 PM – 8:00 PM</td>
-                <td>Silambam & Karate</td>
-              </tr>
+<!-- COACHES -->
 
-              <tr>
-                <td>8:00 PM – 9:00 PM</td>
-                <td>Skating & Archery</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
+<section class="coaches" id="coaches">
 
-    <section class="levels">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Aim Higher</p>
-          <h2>COMPETITION LEVELS</h2>
-          <div class="gold-line"></div>
-          <p>Work towards greater achievements.</p>
+    <div class="container">
+
+        <div class="section-heading">
+            <small>GUIDANCE & DEVELOPMENT</small>
+            <h2>OUR <span class="gold">COACHES</span></h2>
+            <p>
+                Every journey towards excellence
+                begins with the right guidance.
+            </p>
         </div>
 
-        <div class="levels-grid">
-          <div class="level reveal">
-            <h3>District</h3>
-            <p>Begin your journey</p>
-          </div>
+        <div class="coach-box">
 
-          <div class="level reveal">
-            <h3>State</h3>
-            <p>Take the next step</p>
-          </div>
+            <h3>LEARN. PRACTISE. IMPROVE.</h3>
 
-          <div class="level reveal">
-            <h3>National</h3>
-            <p>Challenge yourself</p>
-          </div>
+            <p>
+                Our institute focuses on structured
+                training and continuous development
+                across all six sports disciplines.
+                Contact us to learn more about our
+                coaching programmes.
+            </p>
 
-          <div class="level reveal">
-            <h3>International</h3>
-            <p>Reach further goals</p>
-          </div>
         </div>
-      </div>
-    </section>
 
-    <section class="master">
-      <div class="container">
-        <div class="master-card reveal">
-          <p class="master-label">Under the guidance of</p>
-          <h2 class="master-name">S. SRIRAMAN</h2>
-          <p>Master & Instructor</p>
-        </div>
-      </div>
-    </section>
+    </div>
 
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Get In Touch</p>
-          <h2>CONTACT US</h2>
-          <div class="gold-line"></div>
-          <p>For enquiries and training information, contact us.</p>
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>TAKE THE FIRST STEP</small>
+            <h2>CONNECT <span class="gold">WITH US</span></h2>
+            <p>
+                Interested in joining our institute?
+                Contact us for programme and admission
+                enquiries.
+            </p>
         </div>
 
         <div class="contact-grid">
 
-          <div class="contact-item reveal">
-            <h3>Call Us</h3>
-            <p>
-              <a href="tel:+917339224538">73392 24538</a>
-            </p>
-            <p>
-              <a href="tel:+917550050877">75500 50877</a>
-            </p>
-          </div>
+            <div class="contact-card">
 
-          <div class="contact-item reveal">
-            <h3>Our Location</h3>
-            <p>New Perungalathur</p>
-            <p>Chennai – 600063</p>
-          </div>
+                <h3>VISIT OUR INSTITUTE</h3>
 
-        </div>
-      </div>
-    </section>
+                <p>
+                    <strong>Institute:</strong><br>
+                    AADHIBHAGAVAN MARTIAL ARTS
+                    AND SPORTS INSTITUTE
+                </p>
 
-  </main>
+                <p>
+                    <strong>Location:</strong><br>
+                    New Perungalathur,<br>
+                    Chennai, Tamil Nadu, India.
+                </p>
 
-  <footer>
-    <div class="container">
-      <p class="footer-name">
-        AADHIBHAGAVAN MARTIAL ARTS AND SPORTS INSTITUTE
-      </p>
+                <p>
+                    <strong>Contact Numbers:</strong><br>
+                    +91 73392 24538<br>
+                    +91 75500 50877
+                </p>
 
-      <p>New Perungalathur, Chennai – 600063</p>
+                <a href="https://share.google/N08DuNvLHUQ8h7RLb"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    OPEN GOOGLE MAPS
+                </a>
 
-      <p class="footer-tagline">PRACTICE. DISCIPLINE. EXCEL.</p>
-
-      <p>© <span id="year"></span> AADHIBHAGAVAN. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.12
-    });
-
-    document.querySelectorAll(".reveal").forEach((element) => {
-      observer.observe(element);
-    });
-  </script>
-
-</body>
-</html>
+                <br><br>
